@@ -1,0 +1,6 @@
+{
+  "name": "Kummer Dynamics on secp256k1",
+  "description": "Фундаментальне математичне дослідження алгебраїчної динаміки, централізатора та комутуючих раціональних відображень на Kummer Line кривої secp256k1.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
